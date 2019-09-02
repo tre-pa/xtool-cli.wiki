@@ -45,7 +45,7 @@ artifact:
     - name: entity
       description: Entidade JPA
       required: true
-      options: @entity
+      options: @entities
   depends:
     artifacts:
       - angular-dx:entity
