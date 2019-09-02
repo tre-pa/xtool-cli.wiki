@@ -1,0 +1,9 @@
+= Proposta de arquivos xtool.yaml 
+ 
+== Gerador de Scaffolding
+[source, yaml]
+----
+artifact:
+  name: angular-dx
+  description: Gerador de scaffolding de projetos angular com DevExtreme.  
+----
