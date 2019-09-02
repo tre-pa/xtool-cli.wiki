@@ -1,9 +1,33 @@
 = Proposta de arquivos xtool.yaml 
  
-== Gerador de Scaffolding
+
+== Exemplos 
+
+=== angulark
+
 [source, yaml]
 ----
 artifact:
   name: angular-dx
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
+  params:
+    - name: projectName
+      description: Nome do projeto
+      required: true
+    - name: projectDesc
+      description: Descrição do projeto
+      required: true
+
+gen_app:
+  tpl:
+    - key: projectName
+      value: ${projectName}
+    - key: projectDesc
+      value: ${projectDesc}
+  scripts:
+    - git init
+    - git add .
+    - git commit -m "First Commit"
+  
+   
 ----
