@@ -4,7 +4,7 @@
 
 == Exemplos 
 
-=== Geração do scaffolding angular-dx
+=== Geração do scaffolding de um projeto Angular 
 
 [source, yaml]
 ----
