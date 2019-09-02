@@ -1,5 +1,6 @@
 = Proposta de arquivos xtool.yaml 
- 
+:toc:
+:sectnums: 
 
 == Exemplos 
 
