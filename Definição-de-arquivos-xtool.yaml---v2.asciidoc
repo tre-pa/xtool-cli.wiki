@@ -21,14 +21,42 @@ artifact:
 
 gen_app:
   tpl:
-    - key: projectName
-      value: ${projectName}
-    - key: projectDesc
-      value: ${projectDesc}
+    vars:
+      - key: projectName
+        value: ${projectName}
+      - key: projectDesc
+        value: ${projectDesc}
   scripts:
     - git init
     - git add .
     - git commit -m "First Commit"
   
+   
+----
+
+== Geração de um service angular
+
+[source, yaml]
+----
+artifact:
+  name: angular-dx:service
+  description: Gerador de service angular
+  params:
+    - name: entity
+      description: Entidade JPA
+      required: true
+      options: @entity
+  depends:
+    artifacts:
+      - angular-dx:entity
+  only:
+    - "#{project.type == 'angular'}"
+
+gen_service:
+  tpl:
+    vars:
+      - key: entity
+        value: ${entity}
+
    
 ----
