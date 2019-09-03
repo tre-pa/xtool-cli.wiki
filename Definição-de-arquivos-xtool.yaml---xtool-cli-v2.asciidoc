@@ -67,7 +67,7 @@ artifact:
       options: '#{project.associatedSpringBootProject.entities}'
   depends:
     artifacts:
-      - angular-dx:entity
+       name: angular-dx:entity
   only:
     - "#{project.type == 'angular'}"
 
@@ -79,3 +79,33 @@ gen_service:
 
    
 ----
+
+=== Geração de um CRUD angular
+
+[source, yaml]
+----
+artifact:
+  name: angular-dx:crud
+  description: Gerador de CRUD angular dx
+  params:
+    - name: entity
+      description: Entidade JPA
+      required: true
+      options: '#{project.associatedSpringBootProject.entities}'
+    - name: no-edit
+      description: Sem geração do Edit
+      required: false
+      default: false
+    - name: no-detail
+      description: Sem geração do Detail
+      required: false
+      default: false 
+  depends:
+    artifacts:
+      name: angular-dx:edit
+      only:
+        - '#{no-edit == true}'
+  only:
+    - "#{project.type == 'angular'}"
+
+
