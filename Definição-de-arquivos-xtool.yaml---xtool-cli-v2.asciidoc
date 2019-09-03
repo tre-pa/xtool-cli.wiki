@@ -31,7 +31,32 @@
      ├─/src
      ├─/partials
      ├─ xtool.yaml
-        
+   ├─/crud
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+ ├─/springboot:web   
+   ├─/@default
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/repository
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/specification
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml  
+   ├─/rest
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml 
+ ├─/springboot:fullstack
+   ├─/@default
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml  
 ----
 
 == Exemplos 
