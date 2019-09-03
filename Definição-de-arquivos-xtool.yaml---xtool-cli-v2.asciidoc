@@ -130,4 +130,11 @@ update_import:
 update_declaration:
 
 update_route:
+  file:
+    name: "#{params['ngModule'].path}"
+    route:
+      - path: "'trechos'"
+        children:
+          - path: "''"
+            component: "VeiculosListComponent" 
 
