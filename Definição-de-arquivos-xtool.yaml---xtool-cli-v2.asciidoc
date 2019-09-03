@@ -64,7 +64,7 @@ artifact:
     - name: entity
       description: Entidade JPA
       required: true
-      options: '#{project.associatedSpringBootProject.entities.![name]}'
+      options: "#{project.associatedSpringBootProject.entities.![name]}"
   depends:
     artifacts:
        name: angular-dx:entity
@@ -75,7 +75,7 @@ gen_service:
   tpl:
     vars:
       - key: entity
-        value: '#{params.entity}'
+        value: "#{params.entity}"
 
    
 ----
@@ -91,7 +91,7 @@ artifact:
     - name: entity
       description: Entidade JPA
       required: true
-      options: '#{project.associatedSpringBootProject.entities.![name]}'
+      options: "#{project.associatedSpringBootProject.entities.![name]}"
     - name: noEdit
       description: Sem geração do Edit
       required: false
@@ -104,10 +104,10 @@ artifact:
     artifacts:
       - name: angular-dx:edit
         only:
-          - '#{params.noEdit == true}'
+          - "#{params.noEdit == true}"
       - name: angular-dx:detail
         only:
-          - '#{params.noDetail == true}'
+          - "#{params.noDetail == true}"
   only:
     - "#{project.type == 'angular'}"
 
@@ -115,6 +115,6 @@ gen_crud:
   tpl:
     vars:
       - key: entity
-        value: ${entity}
+        value: "#{params.entity}"
 
 
