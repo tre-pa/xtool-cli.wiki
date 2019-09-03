@@ -191,4 +191,23 @@ update_route:
           - path: ":idTrecho"
             component: TrechoDetailComponent
             when: "#{params['noDetail'] == false}"  
+----
 
+=== Geração do scaffolding de um Spring Boot Fullstack (Spring Boot + Angular)
+
+[source, yaml]
+----
+artifact:
+  name: angular:crud
+  description: Gerador de CRUD angular dx
+  params:
+    - name: noEdit
+      description: Sem geração do Edit
+      required: false
+      default: false
+    - name: noDetail
+      description: Sem geração do Detail
+      required: false
+      default: false 
+
+---- 
