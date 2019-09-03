@@ -108,4 +108,10 @@ artifact:
   only:
     - "#{project.type == 'angular'}"
 
+gen_crud:
+  tpl:
+    vars:
+      - key: entity
+        value: ${entity}
+
 
