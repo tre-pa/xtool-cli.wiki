@@ -198,7 +198,7 @@ update_route:
 [source, yaml]
 ----
 artifact:
-  name: angular:crud
+  name: springboot:fullstack
   description: Gerador de CRUD angular dx
   params:
     - name: projectName
