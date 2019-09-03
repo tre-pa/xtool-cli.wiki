@@ -44,6 +44,7 @@ gen_app:
 Principais funcionalidades o artefato:
 
 . Opções de parâmetros baseada em spEL (_options_).
+. Dependência transitiva de artefatos (_depends_)
 . Execução condicional de artefato (_only_)
 
 [source, yaml]
