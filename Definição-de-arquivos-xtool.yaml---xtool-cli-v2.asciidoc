@@ -210,4 +210,16 @@ artifact:
       required: false
       default: false 
 
+gen_app:
+  tpl:
+    vars:
+      - key: projectName
+        value: "#{params['projectName'].value}"
+      - key: projectDesc
+        value: "#{params['projectDesc'].value}'
+  scripts:
+    - git init
+    - git add .
+    - git commit -m "First Commit"
+
 ---- 
