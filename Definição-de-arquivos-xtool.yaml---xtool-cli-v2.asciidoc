@@ -102,9 +102,12 @@ artifact:
       default: false 
   depends:
     artifacts:
-      name: angular-dx:edit
-      only:
-        - '#{no-edit == true}'
+      - name: angular-dx:edit
+        only:
+          - '#{no-edit == true}'
+      - name: angular-dx:detail
+        only:
+          - '#{no-detail == true}'
   only:
     - "#{project.type == 'angular'}"
 
