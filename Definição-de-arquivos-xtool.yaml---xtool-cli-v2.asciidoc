@@ -10,7 +10,28 @@
    ├─/@default
      ├─/src
      ├─/partials
-     ├─ xtool.yaml    
+     ├─ xtool.yaml 
+   ├─/service
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/entity
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/edit
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/list
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+   ├─/detail
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml
+        
 ----
 
 == Exemplos 
