@@ -8,7 +8,7 @@
 
 Principais funcionalidades o artefato:
 
-. Execução de scripts shell
+. Execução de scripts shell (_scripts_)
 
 [source, yaml]
 ----
@@ -37,6 +37,7 @@ gen_app:
   
    
 ----
+
 
 === Geração de um service angular
 
