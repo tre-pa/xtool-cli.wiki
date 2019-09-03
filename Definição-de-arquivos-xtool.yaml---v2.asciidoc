@@ -34,7 +34,7 @@ gen_app:
    
 ----
 
-== Geração de um service angular
+=== Geração de um service angular
 
 [source, yaml]
 ----
