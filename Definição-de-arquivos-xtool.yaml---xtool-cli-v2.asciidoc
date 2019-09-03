@@ -80,6 +80,9 @@ artifact:
       description: Descrição do projeto
       required: true
 
+workspace:
+  mkdirp: "#{params['projectName'].value}"
+
 gen_app:
   tpl:
     vars:
