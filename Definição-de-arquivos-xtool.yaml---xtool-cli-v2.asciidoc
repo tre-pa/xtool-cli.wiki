@@ -10,7 +10,7 @@
    ├─/@default
      ├─/src
      ├─/partials
-     ├─ xtool.yaml 
+     ├─ xtool.yaml  
    ├─/service
      ├─/src
      ├─/partials
