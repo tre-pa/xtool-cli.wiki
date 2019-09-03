@@ -137,5 +137,5 @@ update_route:
         children:
           - path: "''"
             component: "TrechoDetailComponent"
-        when: "#{params['noDetail'] == false}"  
+            when: "#{params['noDetail'] == false}"  
 
