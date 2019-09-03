@@ -126,7 +126,7 @@ update_import:
       path: "#{params['ngModule'].path}"
       imports: 
         component: 
-          - ""
+          - "#{params['entity'].name}DetailComponent"
 
 update_declaration:
 
