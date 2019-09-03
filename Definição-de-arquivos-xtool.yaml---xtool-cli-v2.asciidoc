@@ -92,11 +92,11 @@ artifact:
       description: Entidade JPA
       required: true
       options: '#{project.associatedSpringBootProject.entities}'
-    - name: no-edit
+    - name: noEdit
       description: Sem geração do Edit
       required: false
       default: false
-    - name: no-detail
+    - name: noDetail
       description: Sem geração do Detail
       required: false
       default: false 
@@ -104,10 +104,10 @@ artifact:
     artifacts:
       - name: angular-dx:edit
         only:
-          - '#{no-edit == true}'
+          - '#{noEdit == true}'
       - name: angular-dx:detail
         only:
-          - '#{no-detail == true}'
+          - '#{noDetail == true}'
   only:
     - "#{project.type == 'angular'}"
 
