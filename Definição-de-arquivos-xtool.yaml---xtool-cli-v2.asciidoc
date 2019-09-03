@@ -68,8 +68,7 @@ artifact:
   depends:
     artifacts:
        name: angular-dx:entity
-  only:
-    - "#{project.type == 'angular'}"
+  only: "#{project.type == 'angular'}"
 
 gen_service:
   tpl:
@@ -103,13 +102,10 @@ artifact:
   depends:
     artifacts:
       - name: angular-dx:edit
-        only:
-          - "#{params['noEdit'].value == true}"
+        only: "#{params['noEdit'].value == true}"
       - name: angular-dx:detail
-        only:
-          - "#{params['noDetail'].value == true}"
-  only:
-    - "#{project.type == 'angular'}"
+        only: "#{params['noDetail'].value == true}"
+  only: "#{project.type == 'angular'}"
 
 gen_crud:
   tpl:
