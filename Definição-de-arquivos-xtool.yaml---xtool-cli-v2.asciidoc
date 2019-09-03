@@ -7,7 +7,10 @@
 ----
 ~/xtool
  ├─/angular:dx
-    ├─/v7  
+   ├─/@default
+     ├─/src
+     ├─/partials
+     ├─ xtool.yaml    
 ----
 
 == Exemplos 
