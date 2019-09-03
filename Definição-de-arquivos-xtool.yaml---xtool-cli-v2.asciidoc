@@ -35,9 +35,9 @@ gen_app:
   tpl:
     vars:
       - key: projectName
-        value: ${projectName}
+        value: '#{params.projectName}'
       - key: projectDesc
-        value: ${projectDesc}
+        value: '#{params.projectDesc}'
   scripts:
     - git init
     - git add .
@@ -75,7 +75,7 @@ gen_service:
   tpl:
     vars:
       - key: entity
-        value: ${entity}
+        value: '#{params.entity}'
 
    
 ----
@@ -104,10 +104,10 @@ artifact:
     artifacts:
       - name: angular-dx:edit
         only:
-          - '#{noEdit == true}'
+          - '#{params.noEdit == true}'
       - name: angular-dx:detail
         only:
-          - '#{noDetail == true}'
+          - '#{params.noDetail == true}'
   only:
     - "#{project.type == 'angular'}"
 
