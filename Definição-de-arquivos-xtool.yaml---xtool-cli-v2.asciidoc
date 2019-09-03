@@ -6,6 +6,10 @@
 
 === Geração do scaffolding de um projeto Angular 
 
+Principais funcionalidades o artefato:
+
+. Execução de scripts shell
+
 [source, yaml]
 ----
 artifact:
@@ -36,6 +40,11 @@ gen_app:
 
 === Geração de um service angular
 
+Principais funcionalidades o artefato:
+
+. Opções de parâmetros baseada em spEL (_options_).
+. Execução de condicional de artefato (_only_)
+
 [source, yaml]
 ----
 artifact:
@@ -45,7 +54,7 @@ artifact:
     - name: entity
       description: Entidade JPA
       required: true
-      options: @entities
+      options: '#{project.associatedSpringBootProject.entities}'
   depends:
     artifacts:
       - angular-dx:entity
