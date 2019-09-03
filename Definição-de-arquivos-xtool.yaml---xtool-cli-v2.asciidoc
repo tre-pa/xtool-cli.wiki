@@ -133,9 +133,9 @@ update_route:
   file:
     name: "#{params['ngModule'].path}"
     route:
-      - path: "trechos"
+      - path: trechos
         children:
           - path: ":idTrecho"
-            component: "TrechoDetailComponent"
+            component: TrechoDetailComponent
             when: "#{params['noDetail'] == false}"  
 
