@@ -125,7 +125,8 @@ update_import:
     ng_module:
       path: "#{params['ngModule'].path}"
       imports: 
-        - "" 
+        component: 
+          - ""
 
 update_declaration:
 
