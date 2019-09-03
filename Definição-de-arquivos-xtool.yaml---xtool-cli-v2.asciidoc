@@ -91,6 +91,10 @@ artifact:
       description: Entidade JPA
       required: true
       options: "#{project.associatedSpringBootProject.entities.![name]}"
+    - name: ngModule
+      description: Módulo Angular
+      required: true
+      options: "#{project.modules.![name]}"
     - name: noEdit
       description: Sem geração do Edit
       required: false
@@ -116,6 +120,6 @@ gen_crud:
 update_module:
   file:
     ng_module:
-      path: "src/app/#{params['entity'].name}/"
+      path: "#{params['ngModule'].path}"
 
 
