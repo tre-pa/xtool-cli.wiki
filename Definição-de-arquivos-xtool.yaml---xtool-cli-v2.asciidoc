@@ -120,9 +120,10 @@ gen_crud:
       - key: entity
         value: "#{params['entity']}"
 
-update_module:
+update_import:
   file:
     ng_module:
       path: "#{params['ngModule'].path}"
-
+      imports: 
+        - "" 
 
