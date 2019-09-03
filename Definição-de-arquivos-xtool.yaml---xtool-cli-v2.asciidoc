@@ -107,7 +107,7 @@ Principais funcionalidades o artefato:
 [source, yaml]
 ----
 artifact:
-  name: angular-dx:service
+  name: angular:service
   description: Gerador de service angular
   params:
     - name: entity
@@ -134,7 +134,7 @@ gen_service:
 [source, yaml]
 ----
 artifact:
-  name: angular-dx:crud
+  name: angular:crud
   description: Gerador de CRUD angular dx
   params:
     - name: entity
