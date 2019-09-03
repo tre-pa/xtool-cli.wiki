@@ -6,7 +6,7 @@
 
 ----
 ~/xtool
- ├─/angular:dx
+ ├─/angular
    ├─/@default
      ├─/src
      ├─/partials
@@ -35,7 +35,7 @@
      ├─/src
      ├─/partials
      ├─ xtool.yaml
- ├─/springboot:web   
+ ├─/springboot  
    ├─/@default
      ├─/src
      ├─/partials
