@@ -201,14 +201,12 @@ artifact:
   name: angular:crud
   description: Gerador de CRUD angular dx
   params:
-    - name: noEdit
-      description: Sem geração do Edit
-      required: false
-      default: false
-    - name: noDetail
-      description: Sem geração do Detail
-      required: false
-      default: false 
+    - name: projectName
+      description: Nome do projeto
+      required: true
+    - name: projectDesc
+      description: Descrição do projeto
+      required: true 
 
 gen_app:
   tpl:
