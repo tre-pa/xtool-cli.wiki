@@ -111,6 +111,11 @@ gen_crud:
   tpl:
     vars:
       - key: entity
-        value: "#{params['entity'].value}"
+        value: "#{params['entity']}"
+
+update_module:
+  file:
+    ng_module:
+      path: "src/app/#{params['entity'].name}/"
 
 
