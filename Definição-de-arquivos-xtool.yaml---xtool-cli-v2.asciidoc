@@ -66,7 +66,6 @@ artifact:
       required: true
       options: "#{project.associatedSpringBootProject.entities}"
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
-
   depends:
     artifacts:
        name: angular-dx:entity
