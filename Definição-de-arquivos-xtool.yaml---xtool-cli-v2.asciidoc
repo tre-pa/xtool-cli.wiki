@@ -70,7 +70,7 @@ Principais funcionalidades o artefato:
 [source, yaml]
 ----
 artifact:
-  name: angular-dx
+  name: @default
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
     - name: projectName
