@@ -96,7 +96,8 @@ artifact:
     - name: ngModule
       description: Módulo Angular
       required: true
-      options: "#{project.modules.![name]}"
+      options: "#{project.modules}"
+      filter: "#{project.modules.![name]}"
     - name: noEdit
       description: Sem geração do Edit
       required: false
