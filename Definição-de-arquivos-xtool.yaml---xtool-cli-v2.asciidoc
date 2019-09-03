@@ -2,6 +2,14 @@
 :toc:
 :sectnums: 
 
+== Estrutura de diretório de artefatos
+
+----
+~/xtool
+ ├─/angular:dx
+    ├─/v7  
+----
+
 == Exemplos 
 
 === Geração do scaffolding de um projeto Angular 
