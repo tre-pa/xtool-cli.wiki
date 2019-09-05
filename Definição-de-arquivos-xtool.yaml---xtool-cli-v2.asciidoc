@@ -70,7 +70,6 @@ Principais funcionalidades o artefato:
 [source, yaml]
 ----
 component:
-  name: @default
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
     - name: projectName
@@ -110,7 +109,6 @@ Principais funcionalidades o artefato:
 [source, yaml]
 ----
 component:
-  name: angular:service
   description: Gerador de service angular
   params:
     - name: entity
@@ -136,7 +134,6 @@ gen_service:
 [source, yaml]
 ----
 component:
-  name: angular:crud
   description: Gerador de CRUD angular dx
   params:
     - name: entity
@@ -196,7 +193,6 @@ update_route:
 [source, yaml]
 ----
 component:
-  name: springboot:fullstack
   description: Gerador de CRUD angular dx
   params:
     - name: projectName
