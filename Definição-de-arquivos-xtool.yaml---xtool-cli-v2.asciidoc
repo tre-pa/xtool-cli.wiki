@@ -63,7 +63,7 @@
 
 === Geração do scaffolding de um projeto Angular 
 
-Comando xtool para execução com componente:
+Comando xtool para execução de componente:
 
 [source,bash]
 ----
