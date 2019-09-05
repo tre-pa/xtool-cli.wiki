@@ -214,6 +214,10 @@ component:
       description: Descrição do projeto
       required: true 
 
+workspace:
+  mkdir: "#{params['projectName'].value}"
+  use: "#{params['projectName'].value}"
+
 gen_app:
   tpl:
     vars:
