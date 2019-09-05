@@ -208,7 +208,7 @@ gen_app:
       - key: projectName
         value: "#{params['projectName'].value}"
       - key: projectDesc
-        value: "#{params['projectDesc'].value}'
+        value: "#{params['projectDesc'].value}"
   scripts:
     - git init
     - git add .
