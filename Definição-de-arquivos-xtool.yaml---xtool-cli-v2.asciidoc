@@ -81,7 +81,7 @@ component:
 
 workspace:
   mkdir: "#{params['projectName'].value}"
-  cd: "#{params['projectName'].value}"
+  use: "#{params['projectName'].value}"
 
 gen_app:
   tpl:
@@ -122,7 +122,7 @@ component:
   only: "#{project.type == 'angular'}"
 
 workspace:
-  cd: 
+  destination: 
     path: "#{project.path}-frontend"
     when: "#{project.type == 'springboot:fullstack'}" 
     
