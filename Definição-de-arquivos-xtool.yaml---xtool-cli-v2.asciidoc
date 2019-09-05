@@ -121,6 +121,12 @@ component:
       name: angular-dx:entity
   only: "#{project.type == 'angular'}"
 
+workspace:
+  cd: 
+    path: "#{project.path}-frontend"
+    when: "#{project.type == 'springboot:fullstack'}" 
+    
+
 gen_service:
   tpl:
     vars:
