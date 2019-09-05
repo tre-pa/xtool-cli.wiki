@@ -63,6 +63,13 @@
 
 === Geração do scaffolding de um projeto Angular 
 
+Comando xtool para execução com componente:
+
+[source,bash]
+----
+xtool:~ exec angular --name project1 --description "Projeto 1"
+----
+
 Principais funcionalidades o artefato:
 
 . Execução de scripts shell (_scripts_)
