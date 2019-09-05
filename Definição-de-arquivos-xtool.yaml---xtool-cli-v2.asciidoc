@@ -80,7 +80,7 @@ component:
       required: true
 
 workspace:
-  mkdirp: "#{params['projectName'].value}"
+  mkdir: "#{params['projectName'].value}"
 
 gen_app:
   tpl:
