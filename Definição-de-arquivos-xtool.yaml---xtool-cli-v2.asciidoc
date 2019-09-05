@@ -168,6 +168,11 @@ component:
       only: "#{params['noDetail'].value == true}"
   only: "#{project.type == 'angular'}"
 
+workspace:
+  destination: 
+    path: "#{project.path}-frontend"
+    when: "#{project.type == 'springboot:fullstack'}" 
+
 gen_crud:
   tpl:
     vars:
