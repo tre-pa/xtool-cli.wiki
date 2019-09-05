@@ -69,7 +69,7 @@ Principais funcionalidades o artefato:
 
 [source, yaml]
 ----
-artifact:
+component:
   name: @default
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
@@ -109,7 +109,7 @@ Principais funcionalidades o artefato:
 
 [source, yaml]
 ----
-artifact:
+component:
   name: angular:service
   description: Gerador de service angular
   params:
@@ -119,7 +119,7 @@ artifact:
       options: "#{project.associatedSpringBootProject.entities}"
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
   depends:
-    artifacts:
+    component:
        name: angular-dx:entity
   only: "#{project.type == 'angular'}"
 
@@ -136,7 +136,7 @@ gen_service:
 
 [source, yaml]
 ----
-artifact:
+component:
   name: angular:crud
   description: Gerador de CRUD angular dx
   params:
@@ -159,7 +159,7 @@ artifact:
       required: false
       default: false 
   depends:
-    artifacts:
+    component:
       - name: angular-dx:edit
         only: "#{params['noEdit'].value == true}"
       - name: angular-dx:detail
@@ -197,7 +197,7 @@ update_route:
 
 [source, yaml]
 ----
-artifact:
+component:
   name: springboot:fullstack
   description: Gerador de CRUD angular dx
   params:
