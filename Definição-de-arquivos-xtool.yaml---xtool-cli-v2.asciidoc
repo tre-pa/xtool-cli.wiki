@@ -81,6 +81,7 @@ component:
 
 workspace:
   mkdir: "#{params['projectName'].value}"
+  cd: "#{params['projectName'].value}"
 
 gen_app:
   tpl:
