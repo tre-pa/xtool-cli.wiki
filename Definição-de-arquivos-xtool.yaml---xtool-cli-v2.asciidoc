@@ -119,8 +119,7 @@ component:
       options: "#{project.associatedSpringBootProject.entities}"
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
   depends:
-    component:
-       name: angular-dx:entity
+      name: angular-dx:entity
   only: "#{project.type == 'angular'}"
 
 gen_service:
@@ -159,11 +158,10 @@ component:
       required: false
       default: false 
   depends:
-    component:
-      - name: angular-dx:edit
-        only: "#{params['noEdit'].value == true}"
-      - name: angular-dx:detail
-        only: "#{params['noDetail'].value == true}"
+    - name: angular-dx:edit
+      only: "#{params['noEdit'].value == true}"
+    - name: angular-dx:detail
+      only: "#{params['noDetail'].value == true}"
   only: "#{project.type == 'angular'}"
 
 gen_crud:
