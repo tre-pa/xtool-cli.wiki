@@ -144,7 +144,7 @@ workspace:
     path: "#{project.path}-frontend"
     when: "#{project.type == 'springboot:fullstack'}" 
     
-gen_service v1:
+gen_service_v1:
   tpl:
     root: v1
     vars:
@@ -152,7 +152,7 @@ gen_service v1:
         value: "#{params['entity'].value}"
   when: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
 
-gen_service v2:
+gen_service_v2:
   tpl:
     root: v2
     vars:
