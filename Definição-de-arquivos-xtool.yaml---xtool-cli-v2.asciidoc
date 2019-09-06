@@ -165,6 +165,7 @@ component:
       options: "#{project.associatedSpringBootProject.entities}"
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
     - name: ngModule
+      label: module
       description: Módulo Angular
       required: true
       options: "#{project.modules}"
