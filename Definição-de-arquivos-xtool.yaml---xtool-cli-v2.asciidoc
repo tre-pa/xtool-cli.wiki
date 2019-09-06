@@ -151,7 +151,7 @@ gen_service v1:
     vars:
       - key: entity
         value: "#{params['entity'].value}"
-  when: #{project.version matches '\\2\\.\\d\\.\\d'}"   
+  when: #{project.version matches '\\1\\.\\d\\.\\d'}"   
 
 gen_service v2:
   tpl:
@@ -159,7 +159,7 @@ gen_service v2:
     vars:
       - key: entity
         value: "#{params['entity'].value}"
-   
+  when: #{project.version matches '\\2\\.\\d\\.\\d'}" 
 ----
 
 === Geração de um CRUD angular
