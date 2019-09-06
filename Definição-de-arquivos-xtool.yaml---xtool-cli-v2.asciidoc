@@ -154,14 +154,18 @@ gen_service_v1:
     variables:
       - key: entity
         value: "#{params['entity'].value}"
+    on_each:
+      echo: "[CREATE] #{tpl['destination'].path}"
   only: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
 
 gen_service_v2:
   tpl:
     root: v2
-    variables:
+    variables:  
       - key: entity
         value: "#{params['entity'].value}"
+    on_each:
+      echo: "[CREATE] #{tpl['destination'].path}"
   only: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
 ----
 
@@ -215,7 +219,8 @@ gen_crud:
     variables:
       - key: entity
         value: "#{params['entity']}"
-
+    on_each:
+      echo: "[CREATE] #{tpl['destination'].path}"
 update_import:
   file:
     ng_module:
@@ -262,6 +267,8 @@ gen_app:
         value: "#{params['projectName'].value}"
       - key: projectDesc
         value: "#{params['projectDesc'].value}"
+    on_each:
+      echo: "[CREATE] #{tpl['destination'].path}"
   scripts:
     - git init
     - git add .
