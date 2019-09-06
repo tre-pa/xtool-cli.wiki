@@ -102,9 +102,11 @@ gen_app:
       - key: projectDesc
         value: "#{params['projectDesc'].value}"
   scripts:
+    - npm i
     - git init
     - git add .
     - git commit -m "First Commit"
+    - code .
   
    
 ----
