@@ -144,7 +144,7 @@ component:
 workspace:
   destination: 
     path: "#{project.path}-frontend"
-    when: "#{project.type == 'springboot:fullstack'}" 
+    only: "#{project.type == 'springboot:fullstack'}" 
     
 gen_service_v1:
   tpl:
@@ -152,7 +152,7 @@ gen_service_v1:
     vars:
       - key: entity
         value: "#{params['entity'].value}"
-  when: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
+  only: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
 
 gen_service_v2:
   tpl:
@@ -160,7 +160,7 @@ gen_service_v2:
     vars:
       - key: entity
         value: "#{params['entity'].value}"
-  when: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
+  only: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
 ----
 
 === Geração de um CRUD angular
@@ -199,7 +199,7 @@ component:
 workspace:
   destination: 
     path: "#{project.path}-frontend"
-    when: "#{project.type == 'springboot:fullstack'}" 
+    only: "#{project.type == 'springboot:fullstack'}" 
 
 gen_crud:
   tpl:
@@ -225,7 +225,7 @@ update_route:
         children:
           - path: ":idTrecho"
             component: TrechoDetailComponent
-            when: "#{params['noDetail'] == false}"  
+            only: "#{params['noDetail'] == false}"  
 ----
 
 === Geração do scaffolding de um Spring Boot Fullstack (Spring Boot + Angular)
