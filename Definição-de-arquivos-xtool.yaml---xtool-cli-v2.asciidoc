@@ -220,6 +220,7 @@ gen_crud:
         value: "#{params['entity']}"
     on_each:
       echo: "[CREATE] #{tpl['destination'].path}"
+
 update_import:
   file:
     ng_module:
