@@ -8,53 +8,53 @@
 ~/xtool
  ├─/angular
    ├─/@default
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml  
    ├─/service
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/entity
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/edit
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/list
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/detail
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/crud
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
  ├─/springboot  
    ├─/@default
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/repository
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml
    ├─/specification
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml  
    ├─/rest
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml 
  ├─/springboot:fullstack
    ├─/@default
-     ├─/src
+     ├─/tpl
      ├─/partials
      ├─ xtool.yaml  
 ----
