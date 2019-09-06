@@ -80,9 +80,11 @@ component:
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
     - name: projectName
+      label: name
       description: Nome do projeto
       required: true
     - name: projectDesc
+      label: description
       description: Descrição do projeto
       required: true
 
