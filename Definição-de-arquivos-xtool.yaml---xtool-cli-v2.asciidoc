@@ -42,6 +42,10 @@
      ├─/tpl
      ├─/partials
      ├─ xtool.yaml
+   ├─/fullstack
+     ├─/tpl
+     ├─/partials
+     ├─ xtool.yaml
    ├─/repository
      ├─/tpl
      ├─/partials
@@ -54,11 +58,6 @@
      ├─/tpl
      ├─/partials
      ├─ xtool.yaml 
- ├─/springboot:fullstack
-   ├─/@default
-     ├─/tpl
-     ├─/partials
-     ├─ xtool.yaml  
 ----
 
 == Exemplos 
