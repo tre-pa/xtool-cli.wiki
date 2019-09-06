@@ -244,6 +244,13 @@ update_route:
 
 === Geração do scaffolding de um Spring Boot Fullstack (Spring Boot + Angular)
 
+Comando xtool para execução de componente:
+
+[source,bash]
+----
+xtool:~ exec springboot:fullstack --name project1 --description "Projeto 1"
+----
+
 [source, yaml]
 ----
 component:
