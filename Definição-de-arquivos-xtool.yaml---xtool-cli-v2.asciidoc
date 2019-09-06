@@ -101,6 +101,8 @@ gen_app:
         value: "#{params['projectName'].value}"
       - key: projectDesc
         value: "#{params['projectDesc'].value}"
+    on_each:
+      echo: "[CREATE] #{tpl['destination'].path}"  
   scripts:
     - npm i
     - git init
