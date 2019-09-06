@@ -153,7 +153,7 @@ gen_service_v1:
     root: v1
     variables:
       - key: entity
-        value: "#{params['entity'].value}"
+        value: "#{params['entity']}"
     on_each:
       echo: "[CREATE] #{tpl['destination'].path}"
   only: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
@@ -163,7 +163,7 @@ gen_service_v2:
     root: v2
     variables:  
       - key: entity
-        value: "#{params['entity'].value}"
+        value: "#{params['entity']}"
     on_each:
       echo: "[CREATE] #{tpl['destination'].path}"
   only: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
@@ -204,9 +204,9 @@ component:
       default: false 
   depends:
     - name: angular-dx:edit
-      only: "#{params['noEdit'].value == true}"
+      only: "#{params['noEdit'] == true}"
     - name: angular-dx:detail
-      only: "#{params['noDetail'].value == true}"
+      only: "#{params['noDetail'] == true}"
   only: "#{project.type == 'angular'}"
 
 workspace:
@@ -257,16 +257,16 @@ component:
       required: true 
 
 workspace:
-  mkdir: "#{params['projectName'].value}"
-  use: "#{params['projectName'].value}"
+  mkdir: "#{params['projectName']}"
+  use: "#{params['projectName']}"
 
 gen_app:
   tpl:
     variables:
       - key: projectName
-        value: "#{params['projectName'].value}"
+        value: "#{params['projectName']}"
       - key: projectDesc
-        value: "#{params['projectDesc'].value}"
+        value: "#{params['projectDesc']}"
     on_each:
       echo: "[CREATE] #{tpl['destination'].path}"
   scripts:
