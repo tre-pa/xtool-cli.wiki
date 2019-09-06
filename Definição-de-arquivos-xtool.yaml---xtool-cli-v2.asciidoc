@@ -298,4 +298,13 @@ xtool:~ exec springboot:entities --diagram main-class.plantuml
 
 [source, yaml]
 ----
+
+gen_entities: 
+  plantuml:
+    each_class:
+      each_stereotype:
+      each_annotation:
+      each_attribute: 
+    each_enum:
+    each_relationship:      
 ----
