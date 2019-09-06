@@ -315,8 +315,25 @@ gen_entities:
               - name: Immutable
                 imports: org.hibernate.Immutable
                 only: "#{plantuml['stereotype'].name == 'Immutable'}"
-      each_annotation:
-      each_attribute: 
+      each_attribute:
+        file: 
+          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java"
+          javaclass:
+            fields:
+              - name: "#{plantuml['field'].name}"
+                type: "#{plantuml['field'].type}"  
+                private: true
+                annotation:
+                  - name: Id
+                    imports: javax.persistence.Id
+                    when: "#{plantuml['field'].properties['id']}"
+                  - name: GeneratorValue
+                      params:
+                        - name: strategy
+                          values: GenerationType.SEQUENCE
+                          imports: javax.persistence.GenerationType
+                        - name: generator
+                          values: SEQ_RT_LOTE          
     each_enum:
     each_relationship:      
 ----
