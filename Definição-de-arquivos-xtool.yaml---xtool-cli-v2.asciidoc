@@ -96,7 +96,7 @@ workspace:
 
 gen_app:
   tpl:
-    vars:
+    variables:
       - key: projectName
         value: "#{params['projectName'].value}"
       - key: projectDesc
@@ -151,7 +151,7 @@ workspace:
 gen_service_v1:
   tpl:
     root: v1
-    vars:
+    variables:
       - key: entity
         value: "#{params['entity'].value}"
   only: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
@@ -159,7 +159,7 @@ gen_service_v1:
 gen_service_v2:
   tpl:
     root: v2
-    vars:
+    variables:
       - key: entity
         value: "#{params['entity'].value}"
   only: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
@@ -212,7 +212,7 @@ workspace:
 
 gen_crud:
   tpl:
-    vars:
+    variables:
       - key: entity
         value: "#{params['entity']}"
 
@@ -257,7 +257,7 @@ workspace:
 
 gen_app:
   tpl:
-    vars:
+    variables:
       - key: projectName
         value: "#{params['projectName'].value}"
       - key: projectDesc
