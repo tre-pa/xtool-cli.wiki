@@ -144,7 +144,6 @@ workspace:
     path: "#{project.path}-frontend"
     when: "#{project.type == 'springboot:fullstack'}" 
     
-
 gen_service v1:
   tpl:
     root: v1
