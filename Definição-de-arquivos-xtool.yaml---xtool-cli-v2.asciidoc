@@ -301,6 +301,7 @@ xtool:~ exec springboot:entities --diagram main-class.plantuml
 
 gen_entities: 
   plantuml:
+    path: 
     each_class:
       each_stereotype:
       each_annotation:
