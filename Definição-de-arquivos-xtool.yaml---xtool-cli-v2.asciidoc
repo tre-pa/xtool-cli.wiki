@@ -13,6 +13,8 @@
      ├─ xtool.yaml  
    ├─/service
      ├─/tpl
+       ├─/v1
+       ├─/v2
      ├─/partials
      ├─ xtool.yaml
    ├─/entity
