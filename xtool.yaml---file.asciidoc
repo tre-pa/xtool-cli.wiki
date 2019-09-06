@@ -1,0 +1,16 @@
+= xtool.yaml - file
+
+Estrutura de trabalho 
+
+[source, yaml]
+----
+file:
+  path: "#{params['entity'].path}"
+  mode: CREATE 
+  javaclass:
+    annotations:
+      - name: ToString
+        params: 
+          - name: of
+            values: [id]
+----
