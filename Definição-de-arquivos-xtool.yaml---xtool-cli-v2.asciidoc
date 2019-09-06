@@ -137,7 +137,7 @@ component:
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
   depends:
       name: angular-dx:entity
-  only: "#{project.type == 'angular'}"
+  only: "#{project.type == 'angular' or project.type == 'springboot:fullstack'}"
 
 workspace:
   destination: 
@@ -145,12 +145,20 @@ workspace:
     when: "#{project.type == 'springboot:fullstack'}" 
     
 
-gen_service:
+gen_service v1:
   tpl:
+    root: v1
     vars:
       - key: entity
         value: "#{params['entity'].value}"
+  when: #{project.version matches '\\2\\.\\d\\.\\d'}"   
 
+gen_service v2:
+  tpl:
+    root: v2
+    vars:
+      - key: entity
+        value: "#{params['entity'].value}"
    
 ----
 
