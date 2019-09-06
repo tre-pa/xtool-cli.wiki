@@ -42,6 +42,10 @@
      ├─/tpl
      ├─/partials
      ├─ xtool.yaml
+   ├─/entities
+     ├─/tpl
+     ├─/partials
+     ├─ xtool.yaml
    ├─/fullstack
      ├─/tpl
      ├─/partials
@@ -282,3 +286,16 @@ gen_app:
     - git commit -m "First Commit"
 
 ---- 
+
+=== Geração de entidades JPA a partir de diagrama plantuml
+
+Comando xtool para execução de componente:
+
+[source,bash]
+----
+xtool:~ exec springboot:entities --diagram main-class.plantuml
+----
+
+[source, yaml]
+----
+----
