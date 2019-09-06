@@ -167,6 +167,13 @@ gen_service_v2:
 
 === Geração de um CRUD angular
 
+Comando xtool para execução de componente:
+
+[source,bash]
+----
+xtool:~ exec angular:crud --entity Foo --no-edit
+----
+
 [source, yaml]
 ----
 component:
