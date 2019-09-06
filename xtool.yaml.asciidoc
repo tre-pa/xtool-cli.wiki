@@ -303,6 +303,8 @@ gen_entities:
   plantuml:
     path: 
     each_class:
+      file:
+        path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}" 
       each_stereotype:
       each_annotation:
       each_attribute: 
