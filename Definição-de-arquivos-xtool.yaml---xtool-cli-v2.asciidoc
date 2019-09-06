@@ -91,16 +91,16 @@ component:
       required: true
 
 workspace:
-  mkdir: "#{params['projectName'].value}"
-  use: "#{params['projectName'].value}"
+  mkdir: "#{params['projectName']}"
+  use: "#{params['projectName']}"
 
 gen_app:
   tpl:
     variables:
       - key: projectName
-        value: "#{params['projectName'].value}"
+        value: "#{params['projectName']}"
       - key: projectDesc
-        value: "#{params['projectDesc'].value}"
+        value: "#{params['projectDesc']}"
     on_each:
       echo: "[CREATE] #{tpl['destination'].path}"  
   scripts:
