@@ -304,8 +304,15 @@ gen_entities:
     path: 
     each_class:
       file:
-        path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}" 
+        path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java" 
       each_stereotype:
+        file:
+          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java" 
+          javaclass:
+            annotations:
+              - name: Immutable
+                imports: org.hibernate.Immutable
+                only: "#{plantuml['stereotype'].name == 'Immutable'}"
       each_annotation:
       each_attribute: 
     each_enum:
