@@ -333,7 +333,7 @@ gen_entities:
                           values: GenerationType.SEQUENCE
                           imports: javax.persistence.GenerationType
                         - name: generator
-                          values: SEQ_RT_LOTE          
+                          values: "#{plantuml['sequence'].name}"          
     each_enum:
     each_relationship:      
 ----
