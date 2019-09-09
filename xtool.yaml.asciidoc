@@ -230,12 +230,12 @@ gen_crud:
       component: 
         - "#{params['entity'].name}DetailComponent"
   ngroute:
-  file: "#{params['ngModule'].path}"
-    - path: trechos
-      children:
-        - path: ":idTrecho"
-          component: TrechoDetailComponent
-          only: "#{params['noDetail'] == false}"  
+    file: "#{params['ngModule'].path}"
+      - path: trechos
+        children:
+          - path: ":idTrecho"
+            component: TrechoDetailComponent
+            only: "#{params['noDetail'] == false}"  
 ----
 
 === Geração do scaffolding de um Spring Boot Fullstack (Spring Boot + Angular)
