@@ -346,6 +346,9 @@ gen_entities:
             only: "#{plantuml.pRelationship.manyToOne or plantuml.pRelationship.oneToOne}"
             annotations: 
               - name: ManyToOne
-                when: "#{plantuml.pRelationship.manyToOne"
+                when: "#{plantuml.pRelationship.manyToOne}"
+              - name: OneToOne
+                when: "#{plantuml.pRelationship.oneToOne}"
+                 
                 
 ----
