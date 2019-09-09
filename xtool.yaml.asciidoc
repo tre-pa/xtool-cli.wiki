@@ -338,7 +338,9 @@ gen_entities:
                         imports: javax.persistence.GenerationType
                       - name: generator
                         values: "SEQ_#{plantuml['class'].name}" 
-                    only: "#{plantuml['property'].name == 'id'}"         
+                    only: "#{plantuml['property'].name == 'id'}"    
+    # Iteração em cada enum do diagrama     
     each_enum:
+    # Iteração em cada relacionamento do diagrama
     each_relationship:      
 ----
