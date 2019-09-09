@@ -343,7 +343,7 @@ gen_entities:
           - name: "#{plantuml.pRelationship.sourceClass.instanceName}"
             type: "#{plantuml.pRelationship.sourceClass.name}" 
             imports: "#{plantuml.pRelationship.sourceClass.fullyQualifiedName}"
-            only: ""#{plantuml.pRelationship.manyToOne or "#plantuml.pRelationship.oneToOne}"
+            only: "#{plantuml.pRelationship.manyToOne or plantuml.pRelationship.oneToOne}"
             annotations: 
               - name: ManyToOne
                 
