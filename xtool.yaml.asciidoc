@@ -307,24 +307,24 @@ gen_entities:
       tpl:
         variables:
           - key: entity
-            value: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.clazz..name}.java" 
+            value: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java" 
       # Iteração em cada stereotype da classe
       each_stereotype:
         file:
-          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.clazz.name}.java" 
+          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java" 
           javaclass:
             annotations:
               - name: Immutable
                 imports: org.hibernate.Immutable
-                only: "#{plantuml.stereotype.name == 'Immutable'}"
+                only: "#{plantuml.pStereotype.name == 'Immutable'}"
       # Iteração em cada atributo da classe
       each_attribute:
         file: 
-          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.clazz.name}.java"
+          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
           javaclass:
             fields:
-              - name: "#{plantuml.field.name}"
-                type: "#{plantuml.field.type}"  
+              - name: "#{plantuml.pField.name}"
+                type: "#{plantuml.pField.type}"  
                 private: true
                 # Iteração nas annotations do atributo
                 annotation:
