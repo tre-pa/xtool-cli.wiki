@@ -310,41 +310,38 @@ gen_entities:
             value: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java" 
       # Iteração em cada stereotype da classe
       each_stereotype:
-        file:
-          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java" 
-          javaclass:
-            annotations:
-              - name: Immutable
-                imports: org.hibernate.Immutable
-                only: "#{plantuml.pStereotype.name == 'Immutable'}"
+        javaclass:
+          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
+          annotations:
+            - name: Immutable
+              imports: org.hibernate.Immutable
+              only: "#{plantuml.pStereotype.name == 'Immutable'}"
       # Iteração em cada atributo da classe
       each_attribute:
-        file: 
+        javaclass:
           path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
-          javaclass:
-            fields:
-              - name: "#{plantuml.pField.name}"
-                type: "#{plantuml.pField.type}"  
-                private: true
-                # Iteração nas annotations do atributo
-                annotation:
-                  - name: Id
-                    imports: javax.persistence.Id
-                    only: "#{plantuml.pProperty.name == 'id'}"
-                  - name: GeneratorValue
-                    params:
-                      - name: strategy
-                        values: GenerationType.SEQUENCE
-                        imports: javax.persistence.GenerationType
-                      - name: generator
-                        values: "SEQ_#{plantum.pClass.name}" 
-                    only: "#{plantuml.pProperty.name == 'id'}"    
+          fields:
+            - name: "#{plantuml.pField.name}"
+              type: "#{plantuml.pField.type}"  
+              private: true
+              # Iteração nas annotations do atributo
+              annotation:
+                - name: Id
+                  imports: javax.persistence.Id
+                  only: "#{plantuml.pProperty.name == 'id'}"
+                - name: GeneratorValue
+                  params:
+                   - name: strategy
+                     values: GenerationType.SEQUENCE
+                     imports: javax.persistence.GenerationType
+                   - name: generator
+                     values: "SEQ_#{plantum.pClass.name}" 
+                  only: "#{plantuml.pProperty.name == 'id'}"    
     # Iteração em cada enum do diagrama     
     each_enum:
-      file: 
-          path: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
-          javaenum:
-            - constants: 
+      javaenum:
+        path: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
+        constants: 
                        
             
     # Iteração em cada relacionamento do diagrama
