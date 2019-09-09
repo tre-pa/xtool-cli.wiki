@@ -105,7 +105,7 @@ gen_app:
       - key: projectDesc
         value: "#{params['projectDesc']}"
     on_each:
-      echo: "[CREATE] #{tpl['destination'].path}"  
+      echo: "[CREATE] #{tpl['destination']}"  
   scripts:
     - npm i
     - git init
@@ -158,7 +158,7 @@ gen_service_v1:
       - key: entity
         value: "#{params['entity']}"
     on_each:
-      echo: "[CREATE] #{tpl['destination'].path}"
+      echo: "[CREATE] #{tpl['destination']}"
   only: #{project.framework.version matches '\\1\\.\\d\\.\\d'}"   
 
 gen_service_v2:
@@ -168,7 +168,7 @@ gen_service_v2:
       - key: entity
         value: "#{params['entity']}"
     on_each:
-      echo: "[CREATE] #{tpl['destination'].path}"
+      echo: "[CREATE] #{tpl['destination']}"
   only: #{project.framework.version matches '\\2\\.\\d\\.\\d'}" 
 ----
 
@@ -223,11 +223,11 @@ gen_crud:
       - key: entity
         value: "#{params['entity']}"
     on_each:
-      echo: "[CREATE] #{tpl['destination'].path}"
+      echo: "[CREATE] #{tpl['destination']}"
 
 update_import:
   ngmodule:
-    path: "#{params['ngModule'].path}"
+    file: "#{params['ngModule'].path}"
     imports: 
       component: 
         - "#{params['entity'].name}DetailComponent"
@@ -235,14 +235,13 @@ update_import:
 update_declaration:
 
 update_route:
-  file:
-    name: "#{params['ngModule'].path}"
-    ngroute:
-      - path: trechos
-        children:
-          - path: ":idTrecho"
-            component: TrechoDetailComponent
-            only: "#{params['noDetail'] == false}"  
+  ngroute:
+  file: "#{params['ngModule'].path}"
+    - path: trechos
+      children:
+        - path: ":idTrecho"
+          component: TrechoDetailComponent
+          only: "#{params['noDetail'] == false}"  
 ----
 
 === Geração do scaffolding de um Spring Boot Fullstack (Spring Boot + Angular)
@@ -278,7 +277,7 @@ gen_app:
       - key: projectDesc
         value: "#{params['projectDesc']}"
     on_each:
-      echo: "[CREATE] #{tpl['destination'].path}"
+      echo: "[CREATE] #{tpl['destination']}"
   scripts:
     - git init
     - git add .
@@ -300,7 +299,7 @@ xtool:~ exec springboot:entities --diagram main-class.plantuml
 
 gen_entities: 
   plantuml:
-    path: 
+    file: 
     # Iteração em cada classe do diagrama
     each_class:
       tpl:
@@ -310,7 +309,7 @@ gen_entities:
       # Iteração em cada stereotype da classe
       each_stereotype:
         javaclass:
-          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
+          file: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
           annotations:
             - name: Immutable
               imports: org.hibernate.Immutable
@@ -318,7 +317,7 @@ gen_entities:
       # Iteração em cada atributo da classe
       each_attribute:
         javaclass:
-          path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
+          file: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java"
           fields:
             - name: "#{plantuml.pField.name}"
               type: "#{plantuml.pField.type}"  
@@ -339,7 +338,7 @@ gen_entities:
     # Iteração em cada enum do diagrama     
     each_enum:
       javaenum:
-        path: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
+        file: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
         constants: #{plantuml.pEnum.values}
                        
             
