@@ -330,7 +330,7 @@ gen_entities:
                 annotation:
                   - name: Id
                     imports: javax.persistence.Id
-                    only: "#{plantuml['field'].properties['name'] == 'id'}"
+                    only: "#{plantuml['property'].name == 'id'}"
                   - name: GeneratorValue
                     params:
                       - name: strategy
