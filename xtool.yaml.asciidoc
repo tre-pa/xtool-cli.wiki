@@ -328,12 +328,12 @@ gen_entities:
                     imports: javax.persistence.Id
                     only: "#{plantuml['field'].properties['id']}"
                   - name: GeneratorValue
-                      params:
-                        - name: strategy
-                          values: GenerationType.SEQUENCE
-                          imports: javax.persistence.GenerationType
-                        - name: generator
-                          values: "#{plantuml['sequence'].name}"          
+                    params:
+                      - name: strategy
+                        values: GenerationType.SEQUENCE
+                        imports: javax.persistence.GenerationType
+                      - name: generator
+                        values: "#{plantuml['sequence'].name}"          
     each_enum:
     each_relationship:      
 ----
