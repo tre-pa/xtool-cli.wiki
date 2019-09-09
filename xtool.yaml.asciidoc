@@ -310,7 +310,7 @@ gen_entities:
           annotations:
             - name: Immutable
               imports: org.hibernate.Immutable
-              only: "#{plantuml.pStereotype.name == 'Immutable'}"
+              only: "#{plantuml.pClass.hasStereotype('Immutable')}"
       # Iteração em cada atributo da classe
       each_attribute:
         javaclass:
