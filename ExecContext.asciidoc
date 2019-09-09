@@ -1,0 +1,7 @@
+= Classe de Contexto de Execução
+
+[source, java]
+----
+public interface ExecContext {
+}
+----
