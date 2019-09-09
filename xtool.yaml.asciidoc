@@ -317,7 +317,7 @@ gen_entities:
               - name: Immutable
                 imports: org.hibernate.Immutable
                 only: "#{plantuml['stereotype'].name == 'Immutable'}"
-      # Iteraco em cada atributo da classe
+      # Iteração em cada atributo da classe
       each_attribute:
         file: 
           path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java"
@@ -326,6 +326,7 @@ gen_entities:
               - name: "#{plantuml['field'].name}"
                 type: "#{plantuml['field'].type}"  
                 private: true
+                # Iteração nas annotations do atributo
                 annotation:
                   - name: Id
                     imports: javax.persistence.Id
