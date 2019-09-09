@@ -299,7 +299,7 @@ gen_entities:
       tpl:
         variables:
           - key: entity
-            value: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml.pClass.name}.java" 
+            value: "#{plantuml.pClass}" 
       # Iteração em cada stereotype da classe
       each_stereotype:
         javaclass:
@@ -331,6 +331,10 @@ gen_entities:
                   only: "#{plantuml.pProperty.name == 'id'}"    
     # Iteração em cada enum do diagrama     
     each_enum:
+      tpl:
+        variables:
+          - key: enum
+            value: "#{plantuml.pEnum}" 
       javaenum:
         file: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
         constants: #{plantuml.pEnum.values}
