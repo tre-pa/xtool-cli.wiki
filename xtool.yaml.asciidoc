@@ -44,6 +44,8 @@
      ├─ xtool.yaml
    ├─/entities
      ├─/tpl
+       ├─/javaclass
+       ├─/javaenum
      ├─/partials
      ├─ xtool.yaml
    ├─/fullstack
@@ -297,6 +299,7 @@ gen_entities:
     # Iteração em cada classe do diagrama
     each_class:
       tpl:
+        root: javaclass
         variables:
           - key: entity
             value: "#{plantuml.pClass}" 
@@ -332,6 +335,7 @@ gen_entities:
     # Iteração em cada enum do diagrama     
     each_enum:
       tpl:
+        root: javaenum
         variables:
           - key: enum
             value: "#{plantuml.pEnum}" 
