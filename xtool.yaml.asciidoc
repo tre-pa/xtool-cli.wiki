@@ -302,11 +302,13 @@ xtool:~ exec springboot:entities --diagram main-class.plantuml
 gen_entities: 
   plantuml:
     path: 
+    # Iteração em cada classe do diagrama
     each_class:
       tpl:
         variables:
           - key: entity
             value: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java" 
+      # Iteração em cada stereotype da classe
       each_stereotype:
         file:
           path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java" 
