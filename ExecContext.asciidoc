@@ -20,6 +20,8 @@ public interface ExecContext {
 ----
 public interface TemplateContext {
     
+    String getRoot();
+    
     String getDestination();
      
 } 
