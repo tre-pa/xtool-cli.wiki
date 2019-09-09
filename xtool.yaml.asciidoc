@@ -340,8 +340,7 @@ gen_entities:
       javaenum:
         file: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
         constants: #{plantuml.pEnum.values}
-                       
-            
+             
     # Iteração em cada relacionamento do diagrama
     each_relationship:      
 ----
