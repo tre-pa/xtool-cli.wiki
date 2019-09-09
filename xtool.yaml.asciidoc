@@ -330,19 +330,19 @@ gen_entities:
                 annotation:
                   - name: Id
                     imports: javax.persistence.Id
-                    only: "#{plantuml.property..name == 'id'}"
+                    only: "#{plantuml.pProperty..name == 'id'}"
                   - name: GeneratorValue
                     params:
                       - name: strategy
                         values: GenerationType.SEQUENCE
                         imports: javax.persistence.GenerationType
                       - name: generator
-                        values: "SEQ_#{plantum.clazz.name}" 
-                    only: "#{plantuml.property.name == 'id'}"    
+                        values: "SEQ_#{plantum.pClass.name}" 
+                    only: "#{plantuml.pProperty.name == 'id'}"    
     # Iteração em cada enum do diagrama     
     each_enum:
       file: 
-          path: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.p_enum.name}.java"
+          path: "src/main/java/#{project.rootpkg.dir}/domain/enums/#{plantuml.pEnum.name}.java"
     # Iteração em cada relacionamento do diagrama
     each_relationship:      
 ----
