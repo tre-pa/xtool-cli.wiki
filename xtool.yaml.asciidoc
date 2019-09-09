@@ -323,7 +323,7 @@ gen_entities:
               annotation:
                 - name: Id
                   imports: javax.persistence.Id
-                  only: "#{plantuml.pProperty.name == 'id'}"
+                  only: "#{plantuml.pField.hasProperty('id')}"
                 - name: GeneratorValue
                   params:
                    - name: strategy
@@ -331,7 +331,7 @@ gen_entities:
                      imports: javax.persistence.GenerationType
                    - name: generator
                      values: "SEQ_#{plantum.pClass.name}" 
-                  only: "#{plantuml.pProperty.name == 'id'}"    
+                  only: "#{plantuml.pField.hasProperty('id')}"    
     # Iteração em cada enum do diagrama     
     each_enum:
       tpl:
