@@ -30,5 +30,11 @@ public interface TemplateContext {
 public interface PlantumlContext {
     
     PlantClassRepresentation getPClass();
+
+    PlantClassFieldRepresentation getPField();
+
+    PlantStereotypeRepresentation getPStereotype();
+
+    PlantEnumRepresentation getPEnum();
 }
 ----
