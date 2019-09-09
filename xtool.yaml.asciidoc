@@ -337,8 +337,8 @@ gen_entities:
                         values: GenerationType.SEQUENCE
                         imports: javax.persistence.GenerationType
                       - name: generator
-                        values: "#{plantuml['sequence'].name}" 
-                    only: "#{plantuml['field'].properties['name'] == 'id'}"         
+                        values: "SEQ_#{plantuml['class'].name}" 
+                    only: "#{plantuml['property'].name == 'id'}"         
     each_enum:
     each_relationship:      
 ----
