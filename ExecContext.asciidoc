@@ -3,5 +3,15 @@
 [source, java]
 ----
 public interface ExecContext {
+    
+    Project getProject();
+   
+    Map<String,Object> getParams();
+    
+    TemplateContext getTpl(); 
+
+    PlantumlContext getPlantuml();
+     
+
 }
 ----
