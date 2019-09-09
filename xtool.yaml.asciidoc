@@ -337,4 +337,14 @@ gen_entities:
              
     # Iteração em cada relacionamento do diagrama
     each_relationship:      
+      javaclass:
+        file:
+        fields:
+          - name: "#{plantuml.pRelationship.sourceClass.instanceName}"
+            type: "#{plantuml.pRelationship.sourceClass.name}" 
+            imports: "#{plantuml.pRelationship.sourceClass.fullyQualifiedName}"
+            only: ""#{plantuml.pRelationship.manyToOne or "#plantuml.pRelationship.oneToOne}"
+            annotations: 
+              - name: ManyToOne
+                
 ----
