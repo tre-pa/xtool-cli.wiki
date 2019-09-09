@@ -15,3 +15,19 @@ public interface ExecContext {
 
 }
 ----
+
+[source, java]
+----
+public interface TemplateContext {
+    
+     
+} 
+----
+
+[source, java]
+----
+public interface PlantumlContext {
+    
+    PlantClassRepresentation getPClass();
+}
+----
