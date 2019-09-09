@@ -317,6 +317,7 @@ gen_entities:
               - name: Immutable
                 imports: org.hibernate.Immutable
                 only: "#{plantuml['stereotype'].name == 'Immutable'}"
+      # Iteraco em cada atributo da classe
       each_attribute:
         file: 
           path: "src/main/java/#{project.rootpkg.dir}/domain/#{plantuml['class'].name}.java"
