@@ -349,6 +349,17 @@ gen_entities:
                 when: "#{plantuml.pRelationship.manyToOne}"
               - name: OneToOne
                 when: "#{plantuml.pRelationship.oneToOne}"
+          - name: "#{plantuml.pRelationship.sourceClass.instanceName}"
+            type: "List<#{plantuml.pRelationship.sourceClass.name}>" 
+            imports: 
+              - "java.util.List"
+              - "#{plantuml.pRelationship.sourceClass.fullyQualifiedName}"
+            only: "#{plantuml.pRelationship.manyToOne or plantuml.pRelationship.oneToOne}"
+            annotations: 
+              - name: ManyToMany
+                when: "#{plantuml.pRelationship.manyToMany}"
+              - name: OneToMany
+                when: "#{plantuml.pRelationship.oneToMany}"
                  
                 
 ----
