@@ -340,6 +340,7 @@ gen_entities:
       javaclass:
         file:
         fields:
+          # Relacionamento do Tipo ManyToOne ou OneToOne
           - name: "#{plantuml.pRelationship.sourceClass.instanceName}"
             type: "#{plantuml.pRelationship.sourceClass.name}" 
             imports: "#{plantuml.pRelationship.sourceClass.fullyQualifiedName}"
@@ -349,6 +350,8 @@ gen_entities:
                 when: "#{plantuml.pRelationship.manyToOne}"
               - name: OneToOne
                 when: "#{plantuml.pRelationship.oneToOne}"
+
+          # Relacionamento do Tipo ManyToMany e OneToMany
           - name: "#{plantuml.pRelationship.sourceClass.instanceName}"
             type: "List<#{plantuml.pRelationship.sourceClass.name}>" 
             imports: 
