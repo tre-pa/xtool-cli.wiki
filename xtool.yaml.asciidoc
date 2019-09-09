@@ -319,7 +319,7 @@ gen_entities:
             - name: "#{plantuml.pField.name}"
               type: "#{plantuml.pField.type}"  
               private: true
-              # Iteração nas annotations do atributo
+              # Definição das annotations do atributo baseado nas properties
               annotation:
                 - name: Id
                   imports: javax.persistence.Id
