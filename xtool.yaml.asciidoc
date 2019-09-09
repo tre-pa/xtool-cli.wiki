@@ -226,19 +226,18 @@ gen_crud:
       echo: "[CREATE] #{tpl['destination'].path}"
 
 update_import:
-  file:
-    ng_module:
-      path: "#{params['ngModule'].path}"
-      imports: 
-        component: 
-          - "#{params['entity'].name}DetailComponent"
+  ngmodule:
+    path: "#{params['ngModule'].path}"
+    imports: 
+      component: 
+        - "#{params['entity'].name}DetailComponent"
 
 update_declaration:
 
 update_route:
   file:
     name: "#{params['ngModule'].path}"
-    route:
+    ngroute:
       - path: trechos
         children:
           - path: ":idTrecho"
