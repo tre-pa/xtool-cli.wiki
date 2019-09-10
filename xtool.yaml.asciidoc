@@ -146,7 +146,9 @@ component:
       filter: "#{project.associatedSpringBootProject.entities.![name]}"
   depends:
       name: angular-dx:entity
-  only: "#{project.type == 'angular' or project.type == 'springboot:fullstack'}"
+  availability: 
+      condition: "#{project.type == 'angular' or project.type == 'springboot:fullstack'}"
+      on_failure: "O componente deve ser executado em um projeto angular ou springboot:fullstack"
 
 workspace:
   destination: 
