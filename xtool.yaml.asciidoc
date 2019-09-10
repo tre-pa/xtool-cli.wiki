@@ -214,7 +214,9 @@ component:
       only: "#{params['noEdit'] == true}"
     - name: angular-dx:detail
       only: "#{params['noDetail'] == true}"
-  only: "#{project.type == 'angular'}"
+  availability: 
+    condition: "#{project.type == 'angular'}"
+    on_failure: "O componente deve ser executado em um projeto angular"
 
 workspace:
   destination: 
