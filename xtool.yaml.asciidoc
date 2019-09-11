@@ -142,8 +142,7 @@ component:
     - name: entity
       description: Entidade JPA
       required: true
-      options: "#{project.associatedSpringBootProject.entities}"
-      filter: "#{project.associatedSpringBootProject.entities.![name]}"
+      type: Entity
   depends:
       name: angular-dx:entity
   availability: 
@@ -193,22 +192,24 @@ component:
     - name: entity
       description: Entidade JPA
       required: true
-      options: "#{project.associatedSpringBootProject.entities}"
-      filter: "#{project.associatedSpringBootProject.entities.![name]}"
+      type: Entity
     - name: ngModule
       label: module
       description: Módulo Angular
       required: true
-      options: "#{project.modules}"
-      filter: "#{project.modules.![name]}"
+      type: NgModule
     - name: noEdit
       description: Sem geração do Edit
       required: false
       default: false
+      arity: 0
+      type: Boolean
     - name: noDetail
       description: Sem geração do Detail
       required: false
-      default: false 
+      default: false
+      arity: 0
+      type: Boolean 
   depends:
     - name: angular-dx:edit
       only: "#{params['noEdit'] == true}"
