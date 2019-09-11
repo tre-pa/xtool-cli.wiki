@@ -297,6 +297,8 @@ xtool:~ exec springboot:entities --diagram main-class.plantuml
 
 [source, yaml]
 ----
+component:
+  description: Gerador de Entidade JPA via arquivo Plantuml.
 
 gen_entities: 
   plantuml:
