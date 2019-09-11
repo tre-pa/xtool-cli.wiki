@@ -90,10 +90,12 @@ component:
       label: name
       description: Nome do projeto
       required: true
+      type: String 
     - name: projectDesc
       label: description
       description: Descrição do projeto
       required: true
+      type: String
 
 workspace:
   mkdir: "#{params['projectName']}"
