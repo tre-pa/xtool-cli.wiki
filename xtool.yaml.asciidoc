@@ -86,11 +86,11 @@ Principais funcionalidades o artefato:
 component:
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
-    - name: projectName
+    - id: projectName
       label: name
       description: Nome do projeto
       required: true
-    - name: projectDesc
+    - id: projectDesc
       label: description
       description: Descrição do projeto
       required: true
@@ -139,7 +139,7 @@ Principais funcionalidades o artefato:
 component:
   description: Gerador de service angular
   params:
-    - name: entity
+    - id: entity
       description: Entidade JPA
       required: true
       type: Entity
@@ -189,22 +189,24 @@ xtool:~ exec angular:crud --entity Foo --no-edit
 component:
   description: Gerador de CRUD angular dx
   params:
-    - name: entity
+    - id: entity
       description: Entidade JPA
       required: true
       type: Entity
-    - name: ngModule
+    - id: ngModule
       label: module
       description: Módulo Angular
       required: true
       type: NgModule
-    - name: noEdit
+    - id: noEdit
+      label: no-edit
       description: Sem geração do Edit
       required: false
       default: false
       arity: 0
       type: Boolean
-    - name: noDetail
+    - id: noDetail
+      label: no-detail
       description: Sem geração do Detail
       required: false
       default: false
@@ -259,10 +261,12 @@ xtool:~ exec springboot:fullstack --name project1 --description "Projeto 1"
 component:
   description: Gerador de CRUD angular dx
   params:
-    - name: projectName
+    - id: projectName
+      label: name
       description: Nome do projeto
       required: true
-    - name: projectDesc
+    - id: projectDesc
+      label: description
       description: Descrição do projeto
       required: true 
 
