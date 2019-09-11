@@ -87,11 +87,11 @@ component:
   description: Gerador de scaffolding de projetos angular com DevExtreme.  
   params:
     - id: projectName
-      label: name
+      label: --name
       description: Nome do projeto
       required: true
     - id: projectDesc
-      label: description
+      label: --description
       description: Descrição do projeto
       required: true
  
@@ -140,6 +140,7 @@ component:
   description: Gerador de service angular
   params:
     - id: entity
+      label: --entity
       description: Entidade JPA
       required: true
       type: Entity
@@ -190,23 +191,24 @@ component:
   description: Gerador de CRUD angular dx
   params:
     - id: entity
+      label: --entity
       description: Entidade JPA
       required: true
       type: Entity
     - id: ngModule
-      label: module
+      label: --module
       description: Módulo Angular
       required: true
       type: NgModule
     - id: noEdit
-      label: no-edit
+      label: --no-edit
       description: Sem geração do Edit
       required: false
       default: false
       arity: 0
       type: Boolean
     - id: noDetail
-      label: no-detail
+      label: --no-detail
       description: Sem geração do Detail
       required: false
       default: false
@@ -262,11 +264,11 @@ component:
   description: Gerador de CRUD angular dx
   params:
     - id: projectName
-      label: name
+      label: --name
       description: Nome do projeto
       required: true
     - id: projectDesc
-      label: description
+      label: --description
       description: Descrição do projeto
       required: true 
 
