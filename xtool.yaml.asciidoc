@@ -157,7 +157,7 @@ component:
       label: --entity
       description: Entidade JPA
       required: true
-      type: JavaEntity
+      type: JpaEntity
   depends:
       name: angular-dx:entity
   availability: 
@@ -208,7 +208,7 @@ component:
       label: --entity
       description: Entidade JPA
       required: true
-      type: JavaEntity
+      type: JpaEntity
     - id: ngModule
       label: --module
       description: Módulo Angular
