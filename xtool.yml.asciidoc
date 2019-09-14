@@ -8,7 +8,7 @@
 ~/xtool
  ├─jus 
    ├─/angular
-     ├─/@default
+     ├─/app
        ├─/tpl
          ├─/main
          ├─/partials
@@ -46,7 +46,7 @@
          ├─/partials
        ├─ xtool.yaml
    ├─/springboot  
-     ├─/@default
+     ├─/app
        ├─/tpl
          ├─/main
          ├─/partials
