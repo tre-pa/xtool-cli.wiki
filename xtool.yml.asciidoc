@@ -88,7 +88,7 @@ Comando xtool para execução de componente:
 
 [source,bash]
 ----
-xtool:~ exec angular --name project1 --description "Projeto 1"
+xtool:~ exec jus@angular:app --name project1 --description "Projeto 1"
 ----
 
 Principais funcionalidades o artefato:
