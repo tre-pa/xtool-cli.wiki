@@ -6,7 +6,6 @@
 
 ----
 ~/xtool
- ├─jus 
    ├─/angular
      ├─/app
        ├─/tpl
