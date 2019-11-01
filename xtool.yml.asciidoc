@@ -11,72 +11,72 @@
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml  
+       ├─ xtool.yml  
      ├─/service
        ├─/tpl
          ├─/main
            ├─/v1
            ├─/v2
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/entity
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/edit
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/list
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/detail
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/crud
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
    ├─/springboot  
      ├─/app
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/entities
        ├─/tpl
          ├─/main 
            ├─/javaclass
            ├─/javaenum
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/fullstack
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/repository
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml
+       ├─ xtool.yml
      ├─/specification
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml  
+       ├─ xtool.yml  
      ├─/rest
        ├─/tpl
          ├─/main
          ├─/partials
-       ├─ xtool.yaml 
+       ├─ xtool.yml 
 ----
 
 == Exemplos 
