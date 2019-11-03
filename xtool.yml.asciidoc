@@ -97,7 +97,7 @@ Principais funcionalidades o artefato:
 [source, yaml]
 ----
 component:
-  description: Gerador de scaffolding de projetos angular com DevExtreme.  
+  description: Gerador de scaffolding de projetos angular com DevExtreme.
   params:
     - id: projectName
       label: --name
@@ -107,28 +107,25 @@ component:
       label: --description
       description: Descrição do projeto
       required: true
- 
-workspace:
-  mkdir: "#{params['projectName']}"
-  use: "#{params['projectName']}"
-
-gen_app:
-  tpl:
-    variables:
-      - key: projectName
-        value: "#{params['projectName']}"
-      - key: projectDesc
-        value: "#{params['projectDesc']}"
-    on_each:
-      echo: "[CREATE] #{tpl['destination']}"  
-  scripts:
-    - npm i
-    - git init
-    - git add .
-    - git commit -m "First Commit"
-    - code .
-  
-   
+  tasks:
+    - name: Criando diretório de trabalho ${params['projectName']}
+      mkdir: ${params['projectName']}
+    - name: Alterando diretório de destino para ${params['projectName']}
+      destination:
+        path: ${params['projectName']}
+    - name: Iniciando cópia de templates
+      tpl:
+        src: main
+        dest: ${workspace['destination']}
+    - name: Realizando npm install.
+      command: npm i
+    - name: Realizando vesionamento git
+      command:
+        - git init
+        - git add .
+        - git commit -m "First Commit"
+    - name: Abrindo VSCode
+      command: code .
 ----
 
 
